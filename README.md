@@ -1,7 +1,7 @@
 # tcc-redes-ls-advocacia
 trabalho de conclusão do curso de Técnico em Redes de Computadores
 
-# 🌐 Projeto de Infraestrutura de Rede Corporativa — LS Advocacia
+# Projeto de Infraestrutura de Rede Corporativa — LS Advocacia
 
 > **Projeto de Conclusão de Curso (TCC)** — Técnico em Redes de Computadores  
 > **Instituição:** Centro de Educação Profissional Escola Técnica de Santa Maria (ETSM) — Brasília/DF  
@@ -9,7 +9,7 @@ trabalho de conclusão do curso de Técnico em Redes de Computadores
 
 ---
 
-## 📋 Sobre o Projeto
+## Sobre o Projeto
 
 Este repositório reúne a documentação técnica completa, o mapeamento de endereçamento, os scripts de segurança e a simulação prática no **Cisco Packet Tracer** referentes à reestruturação da infraestrutura física e lógica da **LS Advocacia** (escritório especializado em inventários e áreas cíveis correlatas).
 
@@ -17,14 +17,14 @@ O projeto foi concebido para substituir uma rede legada e insegura por uma arqui
 
 ---
 
-## 📂 Arquivos do Repositório
+## Arquivos do Repositório
 
 * `TCC - LS ADVOCACIA.pdf` — Monografia completa contendo diagnóstico, projeto físico/lógico, políticas de segurança, orçamento detalhado e apêndices de configuração.
 * `REDE RONI E GUSTAVO.pkt` — Topologia completa simulada e validada no **Cisco Packet Tracer** (roteamento, switching, VLANs, NAT, SSH, Syslog e Wi-Fi).
 
 ---
 
-## 🏗️ Arquitetura Física e Cabeamento Estruturado
+## Arquitetura Física e Cabeamento Estruturado
 
 * **Topologia Física:** Árvore (Tree), otimizando custo de implantação, manutenção e escalabilidade setorial.
 * **Normatização:** Projetada em conformidade com as normas **ABNT NBR 5410** e **ABNT NBR 14565**.
@@ -35,7 +35,7 @@ O projeto foi concebido para substituir uma rede legada e insegura por uma arqui
 
 ---
 
-## 🧠 Arquitetura Lógica e Segmentação (VLANs)
+## Arquitetura Lógica e Segmentação (VLANs)
 
 A rede foi segmentada em **11 VLANs** com cálculo de sub-redes (**VLSM/CIDR**) para isolamento de tráfego departamental e redução de domínios de broadcast:
 
@@ -55,7 +55,7 @@ A rede foi segmentada em **11 VLANs** com cálculo de sub-redes (**VLSM/CIDR**) 
 
 ---
 
-## ⚙️ Protocolos, Serviços e Equipamentos Implementados
+## Protocolos, Serviços e Equipamentos Implementados
 
 * **Roteamento (Cisco ISR 4331 — `RT1`):**
   * Sub-interfaces com encapsulamento **IEEE 802.1Q (dot1q)** para roteamento Inter-VLAN.
@@ -72,7 +72,7 @@ A rede foi segmentada em **11 VLANs** com cálculo de sub-redes (**VLSM/CIDR**) 
 
 ---
 
-## 🛡️ Camadas de Segurança Implementadas
+## Camadas de Segurança Implementadas
 
 * **Hardening de Ativos Cisco:** Senhas criptografadas (`enable secret`), chaves **RSA 4096 bits**, gerenciamento remoto exclusivo via **SSH** (Telnet e CDP desabilitados) e **ACLs** restringindo o acesso administrativo apenas à sub-rede de TI.
 * **Segurança de Camada 2:** Ativação de **Port-Security** nas portas de acesso dos switches para bloqueio de dispositivos não autorizados por endereço MAC.
@@ -81,7 +81,7 @@ A rede foi segmentada em **11 VLANs** com cálculo de sub-redes (**VLSM/CIDR**) 
 
 ---
 
-## 👨‍💻 Autores e Orientação
+## Autores e Orientação
 
 * **Roni Eriom Campos Magalhães** — [GitHub](https://github.com/Recm116) | [LinkedIn](https://www.linkedin.com/in/ronieriom)
 * **Gustavo Pires Rodrigues**
